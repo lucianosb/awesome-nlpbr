@@ -41,6 +41,8 @@ Curadoria dos melhores links compartilhados no grupo [nlpbr](https://t.me/nlpbr)
 - [Prompts Royale](https://github.com/meistrari/prompts-royale)
 
 
+- [yoio](https://github.com/bitchballout/yoio-bot) - Chatbot brasileiro baseado em regras, sem IA nem modelo de linguagem, com Markov bidirecional, PCFG, POS e BM25; aprende conversando
+
 ## Tutoriais e Cursos
 
 - [Livro Processamento de Linguagem Natural - Brasileiras PLN](https://brasileiraspln.com/livro-pln/)
